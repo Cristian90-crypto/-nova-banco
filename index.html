@@ -1,157 +1,193 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOVA BANCO | Tus finanzas, tu futuro</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
-    body {
-      background: #f4f7fb;
-      color: #172b4d;
-    }
-    header {
-      background: #072f75;
-      color: white;
-      padding: 22px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo {
-      font-size: 26px;
-      font-weight: bold;
-      letter-spacing: 2px;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 22px;
-      font-size: 14px;
-    }
-    .hero {
-      min-height: 520px;
-      padding: 90px 8%;
-      display: flex;
-      align-items: center;
-      background: linear-gradient(90deg, #07377f, #0875c9);
-      color: white;
-    }
-    .hero-content {
-      max-width: 600px;
-    }
-    .hero h1 {
-      font-size: 48px;
-      margin-bottom: 22px;
-      line-height: 1.15;
-    }
-    .hero p {
-      font-size: 18px;
-      line-height: 1.6;
-      margin-bottom: 30px;
-    }
-    .button {
-      display: inline-block;
-      background: white;
-      color: #07377f;
-      padding: 16px 28px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .products {
-      padding: 75px 8%;
-      text-align: center;
-    }
-    .products h2 {
-      font-size: 34px;
-      margin-bottom: 40px;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 25px;
-    }
-    .card {
-      background: white;
-      padding: 35px 25px;
-      border-radius: 12px;
-      box-shadow: 0 5px 20px #00000010;
-      transition: transform .3s;
-    }
-    .card:hover {
-      transform: translateY(-7px);
-    }
-    .card h3 {
-      color: #0756a5;
-      margin-bottom: 15px;
-    }
-    .card p {
-      color: #64748b;
-      line-height: 1.5;
-    }
-    footer {
-      background: #06275c;
-      color: white;
-      text-align: center;
-      padding: 28px;
-    }
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 18px;
-      }
-      nav a {
-        margin: 0 7px;
-      }
-      .hero h1 {
-        font-size: 36px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA BANCO | Acceso de demostración</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f5f6f7;
+  color: #07145f;
+}
+header {
+  margin: 35px 20px 30px;
+  padding: 22px;
+  background: white;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px #00000010;
+}
+.logo {
+  font-size: 29px;
+  font-weight: bold;
+  letter-spacing: -1px;
+  color: #071b85;
+}
+.header-text {
+  font-size: 14px;
+  font-weight: bold;
+  color: #071b85;
+}
+.security {
+  margin: 0 25px 25px;
+  font-size: 14px;
+  color: #26345c;
+}
+.login-box {
+  background: white;
+  margin: 0 20px;
+  padding: 25px 30px 45px;
+  border-radius: 20px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: #07145f;
+}
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+input {
+  width: 100%;
+  padding: 19px;
+  border: 1px solid #aaa;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #f5f5f5;
+  margin-bottom: 25px;
+}
+button {
+  width: 100%;
+  padding: 19px;
+  border: none;
+  border-radius: 9px;
+  background: #071b91;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.register {
+  display: block;
+  text-align: center;
+  margin-top: 35px;
+  color: #071b91;
+  font-weight: bold;
+  text-decoration: none;
+}
+.notice {
+  margin: 30px 20px;
+  padding: 25px;
+  background: #fff6e8;
+  border-radius: 18px;
+  color: #292929;
+  line-height: 1.6;
+}
+.notice strong {
+  display: block;
+  margin-bottom: 12px;
+}
+footer {
+  margin: 30px 20px;
+  padding: 45px 25px;
+  background: #071b91;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  line-height: 2;
+}
+.footer-logo {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+footer small {
+  display: block;
+  margin-top: 35px;
+  color: #c8d5ff;
+}
+@media (max-width: 400px) {
+  h1 {
+    font-size: 34px;
+  }
+  .header-text {
+    font-size: 12px;
+  }
+}
+</style>
 </head>
 <body>
-  <header>
-    <div class="logo">NOVA BANCO</div>
-<nav>
-  <a href="#productos">Productos</a>
-  <a href="#nosotros">Nosotros</a>
-</nav>
-  </header>
-  <section class="hero">
-    <div class="hero-content">
-      <h1>El futuro de tus finanzas comienza hoy.</h1>
-  <p>
-    Descubre una nueva forma de administrar tu dinero.
-    Simple, moderna y diseñada para ti.
-  </p>
-  <a href="#productos" class="button">Descubre NOVA</a>
+<header>
+  <div class="logo">NOVA</div>
+  <div class="header-text">BANCO · DEMO</div>
+</header>
+<div class="security">
+  🔒 Entorno de demostración educativa NOVA BANCO
 </div>
-  </section>
-  <section class="products" id="productos">
-    <h2>Soluciones para tu futuro</h2>
-<div class="cards">
-  <div class="card">
-    <h3>Tarjetas</h3>
-    <p>Una experiencia moderna para tus compras del día a día.</p>
-  </div>
-  <div class="card">
-    <h3>Ahorro</h3>
-    <p>Organiza tus objetivos y construye tu futuro financiero.</p>
-  </div>
-  <div class="card">
-    <h3>Créditos</h3>
-    <p>Conoce soluciones diseñadas para tus proyectos.</p>
-  </div>
-</div>
-  </section>
-  <footer id="nosotros">
-    <p>NOVA BANCO · Proyecto educativo ficticio</p>
-  </footer>
+<section class="login-box">
+  <h1>¡Bienvenido!</h1>
+
+Usuario de prueba
+
+<input
+type=“text”
+id=“usuario”
+placeholder=“Escribe un usuario ficticio”
+autocomplete=“off”
+
+  <button onclick="continuar()">
+    Continuar
+  </button>
+  <a href="#" class="register" onclick="registrarse(event)">
+    Registrarse
+  </a>
+  <p id="mensaje" style="text-align:center;margin-top:25px;"></p>
+</section>
+<section class="notice">
+  <strong>⚠️ Cuida tus datos y tu seguridad</strong>
+  Esta página es una demostración educativa.
+  No introduzcas datos bancarios, tarjetas ni contraseñas reales.
+  No se envía ni almacena información.
+</section>
+<footer>
+  <div class="footer-logo">NOVA</div>
+
+Proyecto educativo ficticio
+
+  <br>
+  Aviso legal · Privacidad · Información
+  <small>
+    © 2026 NOVA BANCO<br>
+    Entorno de demostración. No es una entidad financiera.
+  </small>
+</footer>
+<script>
+function continuar() {
+  const usuario = document.getElementById("usuario").value;
+  if (usuario.trim() === "") {
+    document.getElementById("mensaje").textContent =
+      "Escribe un usuario ficticio para continuar.";
+    return;
+  }
+  document.getElementById("mensaje").textContent =
+    "¡Bienvenido a la demostración, " + usuario + "!";
+}
+function registrarse(event) {
+  event.preventDefault();
+  document.getElementById("mensaje").textContent =
+    "Registro de demostración próximamente.";
+}
+</script>
 </body>
 </html>
